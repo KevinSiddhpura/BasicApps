@@ -36,7 +36,7 @@ button.addEventListener('click', async () => {
         container.style.height = '150px';
 
         setTimeout(() => {
-            input.placeholder = 'Example: KevinSiddhpura';
+            input.placeholder = 'Example: siddhpurakevin';
             input.disabled = false;
 
             if (response.status === 404) {
